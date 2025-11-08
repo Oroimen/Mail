@@ -64,8 +64,8 @@ def main():
         usuario, contrasena = crear_usuario_y_contrasena(nombre_completo, pais)
 
         print("\n--- Sugerencias generadas ---")
-        print(f"Usuario sugerido: {usuario}")
-        print(f"Contraseña sugerida: {contrasena}")
+        print(f"Usuario: {usuario}")
+        print(f"Contraseña: {contrasena}")
         print("-----------------------------")
     except Exception as e:
         print(f"Error: {e}")
